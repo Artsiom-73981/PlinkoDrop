@@ -1,4 +1,4 @@
-package com.plinkodrop.plinkodropgame
+package com.luckydrop.motionlab
 
 import io.flutter.embedding.android.FlutterActivity
 

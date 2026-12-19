@@ -8,7 +8,7 @@
 PRODUCT_NAME = plinkodropgame
 
 // The application's bundle identifier
-PRODUCT_BUNDLE_IDENTIFIER = com.plinkodrop.plinkodropgame
+PRODUCT_BUNDLE_IDENTIFIER = com.luckydrop.motionlab
 
 // The copyright displayed in application information
-PRODUCT_COPYRIGHT = Copyright © 2026 com.plinkodrop. All rights reserved.
+PRODUCT_COPYRIGHT = Copyright © 2026 com.luckydrop.motionlab. All rights reserved.

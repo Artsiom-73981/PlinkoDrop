@@ -13,7 +13,7 @@ val keyProperties = Properties().apply {
 val hasKeystore = rootProject.file("key.properties").exists()
 
 android {
-    namespace = "com.plinkodrop.plinkodropgame"
+    namespace = "com.luckydrop.motionlab"
     compileSdk = 36
     ndkVersion = flutter.ndkVersion
 
@@ -23,7 +23,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.plinkodrop.plinkodropgame"
+        applicationId = "com.luckydrop.motionlab"
         minSdk = 26
         targetSdk = 36
         versionCode = flutter.versionCode

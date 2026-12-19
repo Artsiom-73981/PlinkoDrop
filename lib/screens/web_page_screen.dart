@@ -33,6 +33,9 @@ class _WebPageScreenState extends State<WebPageScreen> {
 
   void _initWebView() {
     final String htmlContent = Lingo.line(widget.htmlId);
+    final String baseUrl = Lingo.line(
+      widget.titleId == Ph.settingsPrivacy ? Ph.metaPrivacy : Ph.metaSupport,
+    );
     try {
       final WebViewController ctrl = WebViewController()
         ..setJavaScriptMode(JavaScriptMode.unrestricted)
@@ -48,7 +51,7 @@ class _WebPageScreenState extends State<WebPageScreen> {
           ),
         );
       _controller = ctrl;
-      ctrl.loadHtmlString(htmlContent);
+      ctrl.loadHtmlString(htmlContent, baseUrl: baseUrl);
     } catch (_) {
       _loading = false;
     }
@@ -57,8 +60,11 @@ class _WebPageScreenState extends State<WebPageScreen> {
   void _reload() {
     final WebViewController? ctrl = _controller;
     if (ctrl != null) {
+      final String baseUrl = Lingo.line(
+        widget.titleId == Ph.settingsPrivacy ? Ph.metaPrivacy : Ph.metaSupport,
+      );
       setState(() => _loading = true);
-      ctrl.loadHtmlString(Lingo.line(widget.htmlId));
+      ctrl.loadHtmlString(Lingo.line(widget.htmlId), baseUrl: baseUrl);
     }
   }
 
