@@ -1,0 +1,38 @@
+name: plinkodropgame
+description: "Plinko Drop - neon arcade Plinko+ game powered by Rust pariapp."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  audioplayers: ^6.7.1
+  shared_preferences: ^2.5.5
+  webview_flutter: ^4.14.1
+  webview_flutter_android: ^4.12.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/ui/
+    - assets/balls/
+    - assets/tiles/
+    - assets/audio/
+
+flutter_launcher_icons:
+  android: "ic_launcher"
+  ios: false
+  image_path: "assets/ui/icon.png"
+  adaptive_icon_background: "#1A0028"
+  adaptive_icon_foreground: "assets/ui/icon.png"
+  min_sdk_android: 26

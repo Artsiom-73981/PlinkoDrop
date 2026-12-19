@@ -1,0 +1,11 @@
+[package]
+name = "pariapp"
+version = "1.0.0"
+edition = "2021"
+publish = false
+
+[lib]
+name = "pariapp"
+crate-type = ["cdylib", "staticlib", "lib"]
+
+[dependencies]

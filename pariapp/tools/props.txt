@@ -1,0 +1,61 @@
+; Resource names and technical identifiers used by the Flutter layer.
+; Emitted as masked byte rows by `cargo run -p pariapp_mint`.
+lib.android := libpariapp.so
+lib.macos := libpariapp.dylib
+lib.macos_alt := macos/Runner/libpariapp.dylib
+sym.rise := px_rise
+sym.deal := px_deal
+sym.alloc := px_alloc
+sym.shed := px_shed
+sym.rest := px_rest
+file.save := pd.state.v1
+txt.loading := Loading
+txt.pct := %
+txt.dot := .
+
+; UI & gameplay assets in assets/
+art.logo := assets/ui/logo.webp
+art.load_v := assets/ui/load_v.webp
+art.load_h := assets/ui/load_h.webp
+art.notice_v := assets/ui/notice_v.webp
+art.notice_h := assets/ui/notice_h.webp
+art.bg := assets/ui/bg.webp
+art.frame := assets/ui/frame.webp
+art.pin := assets/ui/pin.webp
+art.coin := assets/ui/coin.webp
+art.icon := assets/ui/icon.webp
+art.btn_play := assets/ui/btn_play.webp
+art.btn_sound := assets/ui/btn_sound.webp
+art.btn_mute := assets/ui/btn_mute.webp
+art.btn_plus := assets/ui/btn_plus.webp
+art.btn_minus := assets/ui/btn_minus.webp
+art.badge_ring := assets/ui/badge_ring.webp
+art.plaque_pink := assets/ui/plaque_pink.webp
+art.plaque_purple := assets/ui/plaque_purple.webp
+
+; 5 Plinko ball skins
+art.ball.0 := assets/balls/ball_0.webp
+art.ball.1 := assets/balls/ball_1.webp
+art.ball.2 := assets/balls/ball_2.webp
+art.ball.3 := assets/balls/ball_3.webp
+art.ball.4 := assets/balls/ball_4.webp
+
+; 8 Multiplier bucket tiles (2, 5, 10, 15, 20, 25, 50, 100)
+art.tile.0 := assets/tiles/x_0.webp
+art.tile.1 := assets/tiles/x_1.webp
+art.tile.2 := assets/tiles/x_2.webp
+art.tile.3 := assets/tiles/x_3.webp
+art.tile.4 := assets/tiles/x_4.webp
+art.tile.5 := assets/tiles/x_5.webp
+art.tile.6 := assets/tiles/x_6.webp
+art.tile.7 := assets/tiles/x_7.webp
+
+; Audio assets (relative to assets/ for audioplayers)
+snd.click := audio/pd_click.wav
+snd.drop := audio/pd_drop.wav
+snd.peg := audio/pd_peg.wav
+snd.win := audio/pd_win.wav
+snd.big := audio/pd_big.wav
+snd.coin := audio/pd_coin.wav
+snd.bonus := audio/pd_bonus.wav
+snd.music := audio/pd_music.wav
